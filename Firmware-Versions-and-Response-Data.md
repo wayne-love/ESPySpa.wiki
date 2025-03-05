@@ -14,7 +14,7 @@ The following table lists all the gathered spa responses, the controller model a
 | RC                | 11        | 12        | 16        | 16         | 16         | 16         | 16         | 18         |  | 11    | 18    |
 | RE                | 36        | 37        | 37        | 32         | 34         | 32         | 32         | 32         |  | 32    | 37    |
 | RG                | 0         | 14        | 14        | 17         | 17         | 17         | 17         | 17         |  | 0     | 17    |
-| **SUM**           | **255**   | **283**   | **288**   | **288**    | **285**    | **289**    | **289**    | **295**    |  |**283**|**295**|
+| **SUM**           | **253**   | **283**   | **288**   | **288**    | **285**    | **289**    | **289**    | **295**    |  |**283**|**295**|
 
 It appears that as the firmware version increases, additional data fields are added. RC, and RE appear to be notable exceptions that have the registers decrease in number between V3/V5, and V6.
 
